@@ -1,3 +1,3 @@
 Welcome to the Major Cloud Services wiki!
 
-![](https://github.com/mycoderesolution/aws-info/blob/master/Cloud%20Computing%20Overview.pdf)
+![]([Cloud Computing Services](https://github.com/mycoderesolution/aws-info/blob/master/Cloud%20Computing%20Overview.pdf))
